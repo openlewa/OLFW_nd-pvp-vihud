@@ -3,6 +3,7 @@ game 'gta5'
 lua54 'yes'
 
 name 'nd-pvp-vihud'
+author 'openlewa'
 description 'ND_Core money/character bridge for vi-hud; hunger and thirst stay hidden'
 version '1.0.0'
 
